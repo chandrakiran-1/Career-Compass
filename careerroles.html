@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polytechnic & Degree Careers</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #2c3e50;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+/* Career Categories */
+.career-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.career-category {
+    flex: 1;
+    min-width: 280px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.career-category h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #2980b9;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 10px;
+}
+
+/* Career Subcategories (Side-by-Side) */
+.career-subcategories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.career-list {
+    flex: 1 1 30%; /* Makes sure the sub-branches are side by side, but take 30% of the space */
+    padding: 20px;
+    background-color: #ecf0f1;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.career-list h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+ul li {
+    font-size: 18px;
+    color: #7f8c8d;
+    margin: 6px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+ul li::before {
+    content: "•";
+    font-size: 18px;
+    color: #2980b9;
+    position: absolute;
+    left: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .career-categories {
+        flex-direction: column;
+    }
+
+    .career-category {
+        flex: none;
+        width: 100%;
+    }
+
+    .career-subcategories {
+        flex-direction: column;
+    }
+
+    .career-list {
+        flex: none;
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .career-category h2 {
+        font-size: 24px;
+    }
+
+    .career-list h3 {
+        font-size: 20px;
+    }
+
+    ul li {
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Careers in Polytechnic, Engineering, and Degree Courses</h1>
+        </header>
+
+        <section class="career-category">
+            <h2>Polytechnic Careers</h2>
+            <div class="career-list">
+                <h3>Mechanical Engineering</h3>
+                <ul>
+                    <li>Mechanical Technician</li>
+                    <li>CAD Designer</li>
+                    <li>Quality Inspector</li>
+                </ul>
+
+                <h3>Civil Engineering</h3>
+                <ul>
+                    <li>Site Supervisor</li>
+                    <li>Construction Engineer</li>
+                    <li>Surveyor</li>
+                </ul>
+
+                <h3>Electrical Engineering</h3>
+                <ul>
+                    <li>Electrician</li>
+                    <li>Power Plant Technician</li>
+                    <li>Control Panel Designer</li>
+                </ul>
+
+                <h3>Electronics & Communication Engineering</h3>
+                <ul>
+                    <li>Telecom Technician</li>
+                    <li>Circuit Designer</li>
+                    <li>Embedded System Engineer</li>
+                </ul>
+
+                <h3>Computer Science Engineering</h3>
+                <ul>
+                    <li>Software Developer</li>
+                    <li>IT Support Engineer</li>
+                    <li>Cybersecurity Technician</li>
+                </ul>
+
+                <h3>Automobile Engineering</h3>
+                <ul>
+                    <li>Vehicle Technician</li>
+                    <li>Auto CAD Designer</li>
+                    <li>Service Engineer</li>
+                </ul>
+
+                <h3>Agricultural Engineering</h3>
+                <ul>
+                    <li>Farm Equipment Engineer</li>
+                    <li>Irrigation Technician</li>
+                </ul>
+
+                <h3>Textile Engineering</h3>
+                <ul>
+                    <li>Textile Designer</li>
+                    <li>Quality Control Specialist</li>
+                </ul>
+
+                <h3>Mining Engineering</h3>
+                <ul>
+                    <li>Mine Surveyor</li>
+                    <li>Safety Inspector</li>
+                    <li>Drilling Engineer</li>
+                </ul>
+
+                <h3>Plastic Engineering</h3>
+                <ul>
+                    <li>Plastic Technologist</li>
+                    <li>Molding Engineer</li>
+                </ul>
+
+                <h3>Chemical Engineering</h3>
+                <ul>
+                    <li>Process Engineer</li>
+                    <li>Lab Technician</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="career-category">
+            <h2>Engineering Careers (B.E/B.Tech - 4 Years)</h2>
+            <div class="career-list">
+                <h3>Computer Science Engineering</h3>
+                <ul>
+                    <li>Software Developer</li>
+                    <li>AI Engineer</li>
+                    <li>Data Scientist</li>
+                </ul>
+
+                <h3>Information Technology</h3>
+                <ul>
+                    <li>IT Consultant</li>
+                    <li>Cybersecurity Analyst</li>
+                    <li>Web Developer</li>
+                </ul>
+
+                <h3>Electrical & Electronics Engineering</h3>
+                <ul>
+                    <li>Electrical Engineer</li>
+                    <li>Embedded Systems Engineer</li>
+                </ul>
+
+                <h3>Electronics & Communication Engineering</h3>
+                <ul>
+                    <li>Telecommunications Engineer</li>
+                    <li>VLSI Designer</li>
+                </ul>
+
+                <h3>Civil Engineering</h3>
+                <ul>
+                    <li>Construction Manager</li>
+                    <li>Structural Engineer</li>
+                    <li>Urban Planner</li>
+                </ul>
+
+                <h3>Mechanical Engineering</h3>
+                <ul>
+                    <li>Automobile Engineer</li>
+                    <li>Manufacturing Engineer</li>
+                </ul>
+
+                <h3>Aeronautical Engineering</h3>
+                <ul>
+                    <li>Aerospace Engineer</li>
+                    <li>Aircraft Designer</li>
+                    <li>Pilot (with additional training)</li>
+                </ul>
+
+                <h3>Agricultural Engineering</h3>
+                <ul>
+                    <li>Agronomist</li>
+                    <li>Irrigation Engineer</li>
+                    <li>Agri-Tech Specialist</li>
+                </ul>
+
+                <h3>Automobile Engineering</h3>
+                <ul>
+                    <li>Automotive Designer</li>
+                    <li>Vehicle Testing Engineer</li>
+                </ul>
+
+                <h3>Bio-Medical Engineering</h3>
+                <ul>
+                    <li>Medical Device Engineer</li>
+                    <li>Prosthetics Designer</li>
+                </ul>
+
+                <h3>Biotechnology Engineering</h3>
+                <ul>
+                    <li>Genetic Engineer</li>
+                    <li>Pharmaceutical Scientist</li>
+                </ul>
+
+                <h3>Industrial Engineering</h3>
+                <ul>
+                    <li>Production Manager</li>
+                    <li>Supply Chain Analyst</li>
+                </ul>
+
+                <h3>Environmental Engineering</h3>
+                <ul>
+                    <li>Sustainability Consultant</li>
+                    <li>Waste Management Engineer</li>
+                </ul>
+
+                <h3>Mining Engineering</h3>
+                <ul>
+                    <li>Mining Manager</li>
+                    <li>Geotechnical Engineer</li>
+                </ul>
+
+                <h3>Marine Engineering</h3>
+                <ul>
+                    <li>Ship Engineer</li>
+                    <li>Port Operations Manager</li>
+                </ul>
+
+                <h3>Textile Engineering</h3>
+                <ul>
+                    <li>Textile Technologist</li>
+                    <li>Fabric Technologist</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="career-category">
+            <h2>Medical Careers (MBBS/BDS/Allied Health Sciences - 5 Years)</h2>
+            <div class="career-list">
+                <h3>MBBS (Doctor of Medicine)</h3>
+                <ul>
+                    <li>Physician</li>
+                    <li>Surgeon</li>
+                    <li>Cardiologist</li>
+                    <li>Neurologist</li>
+                </ul>
+
+                <h3>BDS (Dental Surgery)</h3>
+                <ul>
+                    <li>Dentist</li>
+                    <li>Orthodontist</li>
+                    <li>Oral Surgeon</li>
+                </ul>
+
+                <h3>BAMS (Ayurveda)</h3>
+                <ul>
+                    <li>Ayurvedic Doctor</li>
+                    <li>Herbal Medicine Specialist</li>
+                </ul>
+
+                <h3>BHMS (Homeopathy)</h3>
+                <ul>
+                    <li>Homeopathic Doctor</li>
+                    <li>Wellness Consultant</li>
+                </ul>
+
+                <h3>BUMS (Unani Medicine)</h3>
+                <ul>
+                    <li>Unani Practitioner</li>
+                    <li>Alternative Medicine Specialist</li>
+                </ul>
+
+                <h3>BNYS (Naturopathy)</h3>
+                <ul>
+                    <li>Naturopathic Doctor</li>
+                    <li>Yoga Therapist</li>
+                </ul>
+
+                <h3>Veterinary Science (BVSc)</h3>
+                <ul>
+                    <li>Veterinarian</li>
+                    <li>Animal Welfare Officer</li>
+                </ul>
+
+                <h3>Physiotherapy (BPT)</h3>
+                <ul>
+                    <li>Physiotherapist</li>
+                    <li>Rehabilitation Specialist</li>
+                </ul>
+
+                <h3>Nursing (B.Sc Nursing)</h3>
+                <ul>
+                    <li>Nurse</li>
+                    <li>ICU Specialist</li>
+                    <li>Hospital Administrator</li>
+                </ul>
+
+                <h3>Pharmacy (B.Pharm)</h3>
+                <ul>
+                    <li>Pharmacist</li>
+                    <li>Drug Safety Officer</li>
+                    <li>Pharmaceutical Researcher</li>
+                </ul>
+
+                <h3>Occupational Therapy (BOT)</h3>
+                <ul>
+                    <li>Occupational Therapist</li>
+                    <li>Rehabilitation Consultant</li>
+                </ul>
+
+                <h3>Medical Laboratory Technology (BMLT)</h3>
+                <ul>
+                    <li>Lab Technician</li>
+                    <li>Pathology Specialist</li>
+                </ul>
+
+                <h3>Radiology & Imaging Technology</h3>
+                <ul>
+                    <li>Radiologist</li>
+                    <li>MRI Technician</li>
+                </ul>
+
+                <h3>Cardiac Technology</h3>
+                <ul>
+                    <li>Cardiovascular Technician</li>
+                    <li>ECG Specialist</li>
+                </ul>
+
+                <h3>Nuclear Medicine Technology</h3>
+                <ul>
+                    <li>Radiation Therapy Technician</li>
+                    <li>Cancer Treatment Specialist</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="career-category">
+            <h2>Degree Careers (B.A, B.Sc, B.Com - 3 Years)</h2>
+            <div class="career-list">
+                <h3>B.A (Bachelor of Arts) Careers</h3>
+                <ul>
+                    <li>History, Economics, Political Science (HEP) → Historian, Economist, Civil Services (IAS, IFS, IPS)</li>
+                    <li>Psychology → Psychologist, Counselor, HR Specialist</li>
+                    <li>Fine Arts → Artist, Illustrator, Art Director</li>
+                    <li>Sociology → Social Worker, Research Analyst, NGO Manager</li>
+                    <li>Library Science → Librarian, Archivist, Information Manager</li>
+                </ul>
+
+                <h3>B.Sc (Bachelor of Science) Careers</h3>
+                <ul>
+                    <li>MPC (Mathematics, Physics, Chemistry) → Scientist, Researcher, Data Analyst</li>
+                    <li>Computer Science → Software Developer, Cybersecurity Specialist</li>
+                    <li>Home Science → Nutritionist, Food Technologist, Fashion Designer</li>
+                    <li>Horticulture → Horticulturist, Agronomist, Floriculturist</li>
+                    <li>Biochemistry → Biomedical Scientist, Forensic Scientist</li>
+                    <li>Microbiology → Microbiologist, Vaccine Researcher</li>
+                    <li>Biotechnology → Genetic Engineer, Pharma Researcher</li>
+                </ul>
+
+                <h3>B.Com (Bachelor of Commerce) Careers</h3>
+                <ul>
+                    <li>General → Accountant, Business Consultant</li>
+                    <li>Computers → IT Auditor, E-Commerce Manager</li>
+                    <li>Banking & Finance → Financial Analyst, Investment Banker</li>
+                    <li>Taxation → Tax Consultant, Chartered Accountant (CA - with further study)</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

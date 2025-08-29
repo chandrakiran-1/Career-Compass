@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subjects Cards with Images</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            padding: 20px;
+            width: 100%;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.3s ease-in-out;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .card h3 {
+            color: #333;
+            margin: 10px 0;
+        }
+        
+        .card p {
+            color: #555;
+            font-size: 14px;
+            text-align: center;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Languages">
+            </div>
+            <h3>Languages</h3>
+            <p>English, Hindi, Sanskrit, Foreign Languages (French, German, Spanish, etc.)</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Literature">
+            </div>
+            <h3>Literature</h3>
+            <p>English Literature, Hindi Literature, Sanskrit Literature, Comparative Literature</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="History">
+            </div>
+            <h3>History</h3>
+            <p>Ancient History, Medieval History, Modern History, World History</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Philosophy">
+            </div>
+            <h3>Philosophy</h3>
+            <p>Western Philosophy, Eastern Philosophy, Logic, Ethics</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Fine Arts">
+            </div>
+            <h3>Fine Arts</h3>
+            <p>Painting, Sculpture, Photography, Music, Dance, Theater</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Music">
+            </div>
+            <h3>Music</h3>
+            <p>Vocal Music, Instrumental Music, Music Composition, Musicology</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Dance">
+            </div>
+            <h3>Dance</h3>
+            <p>Classical Dance, Folk Dance, Contemporary Dance, Choreography</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Theater">
+            </div>
+            <h3>Theater</h3>
+            <p>Acting, Playwriting, Direction, Stage Design, Lighting, Sound</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Film Studies">
+            </div>
+            <h3>Film Studies</h3>
+            <p>Film History, Film Theory, Film Criticism, Screenwriting, Film Production</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Media Studies">
+            </div>
+            <h3>Media Studies</h3>
+            <p>Journalism, Mass Communication, Public Relations, Advertising, Broadcasting</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Cultural Studies">
+            </div>
+            <h3>Cultural Studies</h3>
+            <p>Cultural Theory, Cultural History, Cultural Anthropology, Cultural Sociology</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Religious Studies">
+            </div>
+            <h3>Religious Studies</h3>
+            <p>Comparative Religion, Theology, Philosophy of Religion, Religious History</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Anthropology">
+            </div>
+            <h3>Anthropology</h3>
+            <p>Social Anthropology, Cultural Anthropology, Physical Anthropology, Archaeological Anthropology</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Sociology">
+            </div>
+            <h3>Sociology</h3>
+            <p>Social Theory, Social Research, Social Policy, Social Work</p>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <img src="https://via.placeholder.com/200" alt="Psychology">
+            </div>
+            <h3>Psychology</h3>
+            <p>Clinical Psychology, Counseling Psychology, Developmental Psychology, Social Psychology</p>
+        </div>
+    </div>
+</body>
+</html>
